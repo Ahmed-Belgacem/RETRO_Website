@@ -46,5 +46,4 @@ Ready for Vercel or any static host — configure a fallback rewrite to
 
 ## Credits
 
-Original static site by **Ahmed Belgacem** and **Amine BenHamida**; rebuilt as a
-React application.
+site by **Ahmed Belgacem** and **Amine BenHamida**
