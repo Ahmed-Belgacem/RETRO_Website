@@ -1,0 +1,409 @@
+/* ============================================================
+   NEXTECH — retro zone page
+   ============================================================ */
+
+body.retro-mode {
+  background-color: #050510 !important;
+  background-image:
+    linear-gradient(rgba(0, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(120, 0, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 0, 255, 0.04) 1px, transparent 1px);
+  background-size:
+    60px 60px,
+    60px 60px,
+    12px 12px,
+    12px 12px;
+  min-height: 100vh;
+}
+
+body.retro-mode .site-main {
+  background: transparent;
+}
+
+body.retro-mode .navbar {
+  background: rgba(5, 5, 16, 0.85) !important;
+  border-bottom-color: rgba(0, 255, 255, 0.12) !important;
+}
+
+body.retro-mode .footer {
+  background: #050510;
+  border-top-color: rgba(0, 255, 255, 0.15);
+}
+
+.retrozone {
+  margin-top: 79px;
+  min-height: 420px;
+  padding: 80px 0 60px;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.retrozonesec {
+  position: relative;
+  width: 100%;
+  padding: 0;
+}
+
+.retroheader {
+  position: relative;
+  z-index: 2;
+}
+
+.retrotitley {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+  font-family: "Orbitron", monospace;
+  font-size: clamp(44px, 8vw, 80px);
+  font-weight: 900;
+  letter-spacing: 10px;
+  line-height: 1.2;
+}
+
+.bordery {
+  border: 1px solid #e00060;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow:
+    0 0 5px #e00060,
+    inset 0 0 12px rgba(224, 0, 96, 0.15);
+}
+
+.glitchy {
+  color: #e00060;
+  position: relative;
+  text-shadow:
+    2px 2px 0 cyan,
+    -2px -2px 0 yellow;
+  animation: glitchy 1s infinite;
+}
+
+.pixel-text {
+  font-family: "VT323", monospace;
+  color: #1baedf;
+  font-size: clamp(56px, 10vw, 100px);
+  line-height: 1.2;
+  text-shadow: 0 0 20px #1baedf;
+}
+
+.retrozone .retro-subtitle {
+  margin: 16px 0 12px;
+  color: #00ffff;
+  font-family: "Orbitron", monospace;
+  font-size: 14px;
+  letter-spacing: 3px;
+  opacity: 0.85;
+}
+
+#t {
+  margin: 0;
+  color: #00ffff;
+  font-family: "VT323", monospace;
+  font-size: 22px;
+  letter-spacing: 1px;
+  line-height: 1.8;
+  text-shadow: 0 0 20px #1baedf;
+  opacity: 0.9;
+}
+
+/* --------------------------- Floating icons --------------------------- */
+
+.retroicon {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  pointer-events: none;
+  filter: drop-shadow(0 0 10px rgba(0, 255, 255, 0.6));
+  animation: floatIcon 4s ease-in-out infinite;
+  z-index: 1;
+}
+
+.joystick {
+  top: -20px;
+  right: 80px;
+  width: 65px;
+  animation-delay: 0s;
+}
+
+.console {
+  top: 60px;
+  left: 30px;
+  width: 55px;
+  animation-delay: 1.5s;
+}
+
+.gamer {
+  bottom: -10px;
+  right: 30px;
+  width: 65px;
+  animation-delay: 0.8s;
+  filter: drop-shadow(0 0 10px rgba(204, 0, 255, 0.6));
+}
+
+/* ------------------------------- Divider ------------------------------- */
+
+.dividersy {
+  width: auto;
+  height: 2px;
+  margin: 35px;
+  background: linear-gradient(90deg, transparent, #00ffff, #cc00ff, transparent);
+}
+
+/* --------------------------- Under construction --------------------------- */
+
+.under-construction {
+  text-align: center;
+  padding: 0;
+}
+
+.consicon {
+  width: 90px;
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 12px rgba(255, 170, 0, 0.5));
+}
+
+.constitle {
+  margin-bottom: 24px;
+  color: #ffaa00;
+  font-family: "Orbitron", monospace;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-shadow: 0 0 16px rgba(255, 170, 0, 0.5);
+}
+
+.consicony {
+  display: block;
+  width: 160px;
+  height: auto;
+  margin: 0 auto 20px;
+  opacity: 0.9;
+  filter: drop-shadow(0 0 8px rgba(255, 170, 0, 0.3));
+}
+
+.conssub {
+  margin: 0;
+  color: rgba(255, 170, 0, 0.65);
+  font-family: "VT323", monospace;
+  font-size: 20px;
+  letter-spacing: 1px;
+  line-height: 1.8;
+}
+
+/* ------------------------------- Keyframes ------------------------------- */
+
+@keyframes floatIcon {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes glitchy {
+  0%,
+  100% {
+    text-shadow:
+      2px 2px 0 cyan,
+      -2px -2px 0 yellow;
+  }
+  25% {
+    text-shadow:
+      -2px -2px 0 cyan,
+      2px 2px 0 yellow;
+  }
+  50% {
+    text-shadow:
+      2px -2px 0 cyan,
+      -2px 2px 0 yellow;
+  }
+  75% {
+    text-shadow:
+      -2px 2px 0 cyan,
+      2px -2px 0 yellow;
+  }
+}
+
+/* --------------------- Light theme + retro page --------------------- */
+
+/* The retro page always uses its own dark arcade theme. These overrides keep
+   the navbar and footer readable when the stored theme is light. */
+
+body.light-mode.retro-mode .navbar {
+  background: rgba(5, 5, 16, 0.85) !important;
+  border-bottom-color: rgba(0, 255, 255, 0.12) !important;
+}
+
+body.light-mode.retro-mode .title1 {
+  color: #ffffff !important;
+}
+
+body.light-mode.retro-mode .title2 {
+  color: #a855f7 !important;
+}
+
+body.light-mode.retro-mode .nav-link {
+  color: #a0a0b8 !important;
+}
+
+body.light-mode.retro-mode .nav-link:hover,
+body.light-mode.retro-mode .nav-link.active {
+  color: #ffffff !important;
+}
+
+body.light-mode.retro-mode .nav-link.retro-link {
+  color: #ff006e !important;
+}
+
+body.light-mode.retro-mode .nav-icon,
+body.light-mode.retro-mode .nav-toggle {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  color: #a0a0b8 !important;
+}
+
+body.light-mode.retro-mode .nav-icon:hover,
+body.light-mode.retro-mode .nav-toggle:hover {
+  background: rgba(168, 85, 247, 0.1) !important;
+  border-color: #a855f7 !important;
+  color: #ffffff !important;
+}
+
+body.light-mode.retro-mode .nav-links {
+  background: rgba(10, 10, 15, 0.98);
+  border-color: rgba(0, 255, 255, 0.15);
+}
+
+body.light-mode.retro-mode .nav-link {
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+body.light-mode.retro-mode .footer {
+  background: #050510;
+  border-top-color: rgba(0, 255, 255, 0.15);
+}
+
+body.light-mode.retro-mode .flinks h4,
+body.light-mode.retro-mode .fmail h4 {
+  color: #ffffff;
+}
+
+body.light-mode.retro-mode .flinks a,
+body.light-mode.retro-mode .fcontent p,
+body.light-mode.retro-mode .fmail p,
+body.light-mode.retro-mode .copyright,
+body.light-mode.retro-mode .flegal a {
+  color: #a0a0b8;
+}
+
+body.light-mode.retro-mode .flinks a:hover,
+body.light-mode.retro-mode .flegal a:hover {
+  color: #a855f7;
+}
+
+body.light-mode.retro-mode .forme input {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(168, 85, 247, 0.25);
+  color: #ffffff;
+}
+
+body.light-mode.retro-mode .forme input::placeholder {
+  color: #a0a0b8;
+}
+
+body.light-mode.retro-mode .underfooter {
+  border-top-color: rgba(168, 85, 247, 0.15);
+}
+
+/* ------------------------------- Responsive ------------------------------- */
+
+@media (max-width: 991px) {
+  .retrozone {
+    margin-top: 65px;
+    padding: 50px 0 70px;
+  }
+
+  .retroicon {
+    opacity: 0.65;
+  }
+
+  .joystick {
+    right: 10px;
+    top: -10px;
+  }
+
+  .console {
+    left: 5px;
+    top: 30px;
+  }
+
+  .gamer {
+    right: 5px;
+    bottom: -5px;
+  }
+}
+
+@media (max-width: 767px) {
+  .retrotitley {
+    gap: 12px;
+    letter-spacing: 0.05em;
+  }
+
+  .bordery {
+    padding: 8px 14px;
+  }
+
+  .retroicon {
+    width: 44px;
+    height: 44px;
+    opacity: 0.5;
+  }
+
+  .joystick,
+  .gamer {
+    width: 44px;
+  }
+
+  .console {
+    width: 38px;
+  }
+
+  #t {
+    font-size: 18px;
+    padding: 0 10px;
+  }
+
+  .retrozone .retro-subtitle {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .dividersy {
+    margin: 26px auto;
+  }
+
+  .consicon {
+    width: 70px;
+  }
+
+  .constitle {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+
+  .consicony {
+    width: 120px;
+  }
+
+  .conssub {
+    font-size: 18px;
+  }
+}
